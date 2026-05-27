@@ -27,3 +27,4 @@ This project analyzes IPL match data from 2008–2017 using SQL and Tableau to i
 - Data Visualization
 - Dashboard Design
 - Data Storytelling
+<img width="1144" height="1033" alt="image" src="https://github.com/user-attachments/assets/aa184667-41ab-4033-a83d-22856d3c172c" />
